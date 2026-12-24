@@ -149,24 +149,27 @@ export const adsEnabled = () => /^ca-pub-\d{10,20}$/.test(ADSENSE.publisherId.tr
 //  改 THEME 一個字就換晒全站顏色。所有顏色會變成 CSS 變數（--c-primary、--c-accent…），
 //  衍生色（淺色底、文字用嘅深色 accent、accent 按鈕上嘅字色）由 src/lib/theme.mjs
 //  按 WCAG AA（4.5:1）自動計算，唔使手動調。
-//  LivHK 主題：沉穩板岩深灰藍 + 暖銅橘，與同系列其他站嘅配色明確區分。
-//    primary #2C3E50 = 頁頭頂線、hero、H1/H2、表格標題列、logo（配白字）
-//    accent  #C96A2B = 暖銅橘，只作細小非文字裝飾（圖示、底線、進度、分隔）
-//    cta     #A9541E = 全站唯一實色白字按鈕（深銅橘），hover #8A4317、active #6E3512
+//  LivHK 主題：工程紙說明書配色——石墨炭灰 + 工業藍綠 + 紙感淺底，與同系列其他站嘅配色明確區分。
+//    bg      #F6F7F9 = 工程紙灰全站底色（Hero 亦改用淺底細線 Editorial 排版，唔再用實心深色塊）
+//    primary #2B2D42 = 石墨炭灰（在 #F6F7F9 上 12.58:1）：標題、表格標題列、頁頭頂線、Logo
+//    accent  #0D7377 = 工業藍綠（在 #F6F7F9 上 5.24:1）：細小非文字裝飾、連結 hover、二次按鈕
+//    warn    #9B2226 = 暗磚紅（在 #F6F7F9 上 7.39:1）：避坑警示色，用於提示框、標籤及浮標 hover
+//    cta     #0D7377 = 全站唯一實色白字按鈕（深工業藍綠），hover #0A5A5D、active #074446
 // =============================================================
 export const THEMES = {
-  'livhk-slate-copper': {
-    label: '板岩灰藍・暖銅橘',
-    primary: '#2C3E50', accent: '#C96A2B', bg: '#FFFFFF', alt: '#F4F6F8',
-    text: '#1C2733', muted: '#55606C',
-    accentInk: '#A9541E', success: '#2E9E7B', successInk: '#2C3E50',
-    cta: '#A9541E', ctaHover: '#8A4317', ctaActive: '#6E3512',
-    dealBg: '#F7F1EC', dealFg: '#8A4317', dealBorder: '#E6D2C2',
-    tagBg: '#FBEDE4', tagFg: '#8A3C24',
+  'livhk-engineering-paper': {
+    label: '工程紙說明書・石墨炭灰・工業藍綠',
+    primary: '#2B2D42', accent: '#0D7377', bg: '#F6F7F9', alt: '#ECEEF3',
+    text: '#1E2030', muted: '#5A5F71',
+    accentInk: '#0D7377', success: '#2E9E7B', successInk: '#0D7377',
+    cta: '#0D7377', ctaHover: '#0A5A5D', ctaActive: '#074446',
+    dealBg: '#E7F1F1', dealFg: '#0A5A5D', dealBorder: '#BFDBDB',
+    tagBg: '#F7E3E4', tagFg: '#9B2226',
+    warn: '#9B2226',
   },
 };
 // 現用主題。build 時可用環境變數 LIVHK_THEME 臨時覆蓋（只供預覽）。
-export const THEME = 'livhk-slate-copper';
+export const THEME = 'livhk-engineering-paper';
 
 // =============================================================
 //  電郵訂閱（Newsletter）

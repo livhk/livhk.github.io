@@ -64,6 +64,8 @@ export function themeVars(name = themeName()) {
     '--c-line': mix(t.primary, white, 0.88),
     '--c-zebra': mix(t.primary, white, 0.965),
     '--c-on-primary-muted': ensure(mix(t.primary, white, 0.72), t.primary, 4.5, white),
+    '--c-warn': t.warn || '#9B2226',
+    '--c-warn-soft': mix(t.warn || '#9B2226', white, 0.90),
   };
   return vars;
 }
@@ -90,6 +92,8 @@ export function themeReport() {
       deal: +contrast(v['--c-deal-fg'], v['--c-deal-bg']).toFixed(2),
       tag: +contrast(v['--c-tag-fg'], v['--c-tag-bg']).toFixed(2),
       onPrimaryMuted: +contrast(v['--c-on-primary-muted'], v['--c-primary']).toFixed(2),
+      warnOnBg: +contrast(v['--c-warn'], v['--c-bg']).toFixed(2),
+      accentInkOnWarnSoft: +contrast(v['--c-accent-ink'], v['--c-warn-soft']).toFixed(2),
     };
   });
 }

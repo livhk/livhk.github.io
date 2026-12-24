@@ -26,7 +26,7 @@ scripts/check-content.mjs  文章質素檢查
 
 ## 新增文章流程
 1. 揀 slug：細楷英文 + 數字 + `-`，例如 `hk-broadband-contract-checklist`。唔可以用 about/contact/privacy/disclaimer/terms/search/archive/category/tag/author/subscribe。
-2. 封面：AI 生成純寫實攝影風 1200×675 WebP（< 150KB），**零文字、零 logo、零水印**，左上角留乾淨空間承托分類浮標（板岩灰藍底白字）。**唔好用其他網站嘅圖。**
+2. 封面：AI 生成純寫實攝影風 1200×675 WebP（< 150KB），**零文字、零 logo、零水印**，左上角留乾淨空間承托分類浮標（石墨炭灰底白字）。**唔好用其他網站嘅圖。**
 3. 建立 `src/content/posts/<slug>.md`：
    ```yaml
    ---
@@ -67,7 +67,7 @@ scripts/check-content.mjs  文章質素檢查
 - 唔好自己作一個 publisher ID。
 
 ## 配色主題（THEME）
-- 現用 `THEME = 'livhk-slate-copper'`：板岩深灰藍 `#2C3E50` + 暖銅橘 `#C96A2B`，CTA 用深銅橘 `#A9541E`。
+- 現用 `THEME = 'livhk-engineering-paper'`：工程紙說明書配色——紙感淺底 `#F6F7F9` + 石墨炭灰 `#2B2D42` + 工業藍綠 `#0D7377`（CTA 同色）+ 避坑警示暗磚紅 `#9B2226`；Hero 為淺底細線 Editorial 排版。
 - 改 `site.config.mjs` 嘅 `THEMES` 或者 `THEME` 就換晒全站顏色；`src/lib/theme.mjs` 會自動調深到 WCAG AA（4.5:1）。用 `node -e "import('./src/lib/theme.mjs').then(m=>console.table(m.themeReport()))"` 核對全部 token ≥4.5。
 - 預覽可以 `LIVHK_THEME=<key> npm run build`。
 - 字體：系統字（PingFang HK／Noto Sans HK…）；標題用裝置本地宋體／Noto Serif，零下載。
