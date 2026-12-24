@@ -1,0 +1,40 @@
+---
+import { SITE, BRAND, FOOTER, CATEGORIES, newsletterForm } from '../../site.config.mjs';
+import Newsletter from './Newsletter.astro';
+const year = new Date().getFullYear();
+const { showNewsletter = true } = Astro.props;
+const nlOn = showNewsletter && !!newsletterForm(); // 未開通訂閱時唔好輸出空白 band
+---
+<footer class="site-footer">
+  {nlOn && <div class="footer-nl"><div class="wrap"><Newsletter variant="footer" id="nl-footer" /></div></div>}
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo--light" href="/">
+          <img class="logo-icon" src={BRAND.footerIcon} width="36" height="36" alt="" loading="lazy" decoding="async" />
+          <span class="logo-text"><span class="logo-name">{SITE.name}</span><span class="logo-sub">{SITE.tagline}</span></span>
+        </a>
+        <p>{BRAND.footerBlurb}</p>
+      </div>
+      <nav aria-label="內容範疇">
+        <h2>內容範疇</h2>
+        <ul>{Object.entries(CATEGORIES).map(([k, c]) => <li><a href={`/category/${k}/`}>{c.name}</a></li>)}</ul>
+      </nav>
+      <nav aria-label={FOOTER.about.title}>
+        <h2>{FOOTER.about.title}</h2>
+        <ul>{FOOTER.about.links.map(([t, h]) => <li><a href={h}>{t}</a></li>)}</ul>
+      </nav>
+      <nav aria-label={FOOTER.legal.title}>
+        <h2>{FOOTER.legal.title}</h2>
+        <ul>
+          {FOOTER.legal.links.map(([t, h]) => <li><a href={h}>{t}</a></li>)}
+          <li><a href="#" data-cookie-settings>Cookie 設定</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-legal">
+      <p><strong>重要提示：</strong>{SITE.name} 係獨立資訊網站，並非電訊營運商、電力公司、電業承辦商、測量師、註冊承建商、裝修公司或政府部門，編輯部亦唔係註冊電業工程人員、測量師或相關專業人士；<strong>本站不提供個別寬頻計劃、電費單、工程安全、裝修報價或法律建議，亦不取代通訊事務管理局辦公室（OFCA）、機電工程署、消費者委員會、中電、港燈、屋宇署等官方公布及合約條款</strong>。所有內容只供一般參考及教育用途，並不構成任何專業意見；月費、電價、補貼、產品規格、保養及法例要求一律以有關機構最新公布為準。如遇電力故障、氣體泄漏、火警或有人受傷，請立即致電 999 或聯絡相關緊急熱線。</p>
+      <p class="copyright">© {SITE.foundedYear === year ? year : `${SITE.foundedYear}–${year}`} {SITE.name}. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
