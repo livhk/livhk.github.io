@@ -107,9 +107,13 @@ faq:
 
 三行都適用嘅底線得一條：標籤參考編號要係「U3-」開頭，同容量型號之間用每年耗電量分高下。本文只供一般參考，不構成個別購買建議；消委會嘅級別、售價同電費係538期測試當時口徑，唔係今日店內價，型號現行級別以機電署紀錄冊同實物標籤為準。
 
-### 查數出處
+**資料來源**
 
 - [機電工程署《能源標籤快訊》第27期（U3全面實施）](https://www.emsd.gov.hk/energylabel/doc/EMSD_MEELS_Newsletter_27.pdf)
 - [機電工程署強制性能源效益標籤計劃零售商須知事項](https://www.emsd.gov.hk/energylabel/doc/Retailer_Notice_2025.pdf)
 - [機電工程署能源標籤網表列型號紀錄冊](https://www.emsd.gov.hk/energylabel/tc/households/select_model.php)
 - [消費者委員會《選擇》538期：17款中小型雪櫃測試新聞稿](https://www.consumer.org.hk/tc/press-release/538-refrigerators)
+
+## 一句講晒
+
+買雪櫃先認U3標籤同保鮮冰格分格公升，再用每年耗電量乘自己每度電價分高下，級別同總容積都唔好單獨作準。
