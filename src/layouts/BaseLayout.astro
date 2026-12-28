@@ -40,6 +40,16 @@ function themeVarsPrimary(n) { return themeCss(n).match(/--c-primary:(#[0-9A-F]{
   {ANALYTICS.ga4Id && (
     <script is:inline define:vars={{ ga4: ANALYTICS.ga4Id, host: ANALYTICS.productionHost, regions: ANALYTICS.deniedRegions }}>
       (function () {
+        var nv = '';
+        try { nv = new URLSearchParams(location.search).get('noga') || ''; } catch (e) {}
+        var noGA = nv === '1';
+        try {
+          if (nv === '1') localStorage.setItem('noga', '1');
+          else if (nv === '0') localStorage.removeItem('noga');
+          if (localStorage.getItem('noga') === '1') noGA = true;
+        } catch (e) {}
+        // LivHK 自家驗站開關：?noga=1 熄 GA（零請求），?noga=0 還原
+        if (noGA) { window.__livhkNoGA = 1; return; }
         if (location.hostname !== host) return; // 只喺正式網域上報
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
