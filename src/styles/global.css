@@ -877,7 +877,7 @@ a:hover { color: var(--c-accent-ink); }
 .prose blockquote { border-left-color: var(--c-warn); background: var(--c-warn-soft); }
 .prose blockquote::before { border-color: var(--c-warn); color: var(--c-warn); }
 .notice { border-left-color: var(--c-warn); background: var(--c-warn-soft); }
-.facts-head { background: var(--c-primary); }
+.facts-head { background: var(--c-primary); color: #fff; } .facts-head h2 { color: #fff; }
 .facts-list li::before { background: #2B2D42; }
 .site-header::before { background: var(--c-primary); }
 .site-footer { background: var(--c-primary-deep); }
