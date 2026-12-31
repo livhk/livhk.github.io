@@ -8,7 +8,7 @@ tags: ["暖風機", "電暖爐", "家居電器安全", "電費計算", "機電�
 cover: "/images/covers/hk-electric-heater-safety-electricity-cost-guide-2026.webp"
 coverAlt: "香港住宅客廳冬夜示意圖：一部陶瓷暖風機平穩放喺地板，遠離窗簾同梳化，窗外係住宅大廈夜景（自製示意圖，唔係實景地點）。"
 coverCredit: "LivHK 自製封面"
-author: 阿軒
+author: editor
 takeaways:
   - "開機前先查插頭：機電工程署講明**切勿購買或使用兩腳插頭的電暖爐**，用前必須檢查有否損壞。"
   - "暖風機同電暖爐要用**獨立固定插座**，唔好共用、唔好用拖板；同一13A插座上電器總耗電量一般**不應超過2,400瓦**。"
